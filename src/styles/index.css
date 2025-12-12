@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom variables */
+:root {
+  --accent: #06b6d4;
+}
+
+/* Glass effect for cards */
+.glass {
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(6px);
+}
+/* ====== PROJECTS IMAGE SCROLL ANIMATION ====== */
+
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-scroll-left {
+  animation: scroll-left 25s linear infinite;
+}
+.perspective {
+  perspective: 1000px; /* enables 3D transform perspective */
+}
+
+.spinY {
+  transform: rotateY(360deg) scale(1.25);
+}
+@keyframes gradient-xy {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient-xy {
+  background-size: 200% 200%;
+  animation: gradient-xy 15s ease infinite;
+}
+@keyframes scroll-smooth {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll-smooth {
+  display: flex;
+  width: max-content;
+  animation: scroll-smooth 30s linear infinite;
+}
+
